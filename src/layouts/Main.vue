@@ -7,7 +7,7 @@ import Header from '../components/Header.vue';
 <template>
     <div class="container mx-auto py-4 flex flex-col gap-4">
         <Header />
-        <slot/>
+        <router-view/>
         <Footer />
     </div>
 </template>

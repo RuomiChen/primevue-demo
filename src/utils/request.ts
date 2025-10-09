@@ -1,4 +1,4 @@
-import { createFetch } from "@vueuse/core"
+import { createFetch } from "@vueuse/core";
 export const BASE_URL = 'https://www-zihao-hk.kooboo.io'
 export const useMyFetch = createFetch({
     baseUrl: 'https://www-zihao-hk.kooboo.io',
@@ -10,9 +10,9 @@ export const useMyFetch = createFetch({
             return { options }
         },
         afterFetch({ data, response, context, execute }) {
-            data = JSON.parse(data)
+
             if (data.code == 0) {
-                return { data:data.data, response }
+                return { data: data.data, response }
             }
             return { data: null, response }
         }

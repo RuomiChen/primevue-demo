@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import Main from './layouts/Main.vue';
-import Carousel from './components/Carousel.vue';
-import Contact from './views/Contact.vue';
+import { Toast } from 'primevue';
+
 </script>
 
 <template>
     <router-view/>
+    <Toast />
 </template>
 
 <style scoped>
